@@ -10,9 +10,8 @@
 
 <img src="https://avatars.githubusercontent.com/u/274557822?s=400&v=4" alt="Arnas" width="210" height="210" align="right"/>
  
--  College Student (18)
 -  Currently improving skill
--  Focused on Full Stack Development (MERN)
+-  Focused on Full Stack Development
 -  Passionate about building real-world applications
 -  Coding | Anime | Gaming | Analytics
 
@@ -56,7 +55,6 @@ My goal is to become a strong software engineer and contribute to impactful prod
 ## 🌐 Connect with Me
 
 * 💼 GitHub: [@arnasdev](https://github.com/arnasdev)
-* 🛒 Fiverr: [My Fiverr Profile](https://www.fiverr.com/s/DB4BoWD)
 * 🔗 LinkedIn: [Arnas Foysal](https://linkedin.com/in/arnas-foysal-6585bb414)
 * 📧 Email: [arnas.codes@gmail.com](mailto:arnas.codes@gmail.com)
 * 💬 Discord: arnas_001
