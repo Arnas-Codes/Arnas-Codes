@@ -1,67 +1,25 @@
-<h1 align="center">Hi there, I'm Arnas 👋</h1>
- 
-<p align="center">
-   | Full-stack web developer |  Building real-world apps
-</p>
-     
----
-  
-## 👨‍💻 About Me  
+# Arnas Foysal
 
-<img src="https://avatars.githubusercontent.com/u/274557822?s=400&v=4" alt="Arnas" width="210" height="210" align="right"/>
- 
--  Currently improving skill
--  Focused on Full Stack Development
--  Passionate about building real-world applications
--  Coding | Anime | Gaming | Analytics
+JavaScript web developer focused on Node.js APIs and React. Open to **paid remote backend and full-stack internships** from Bangladesh.
 
-<br>
+[Portfolio](https://arnas-codes.github.io/Arnas-Codes-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/arnas-foysal-6585bb414/) · [Email](mailto:arnas.codes@gmail.com)
 
-I’m a self-driven developer who started coding to improve my life. I enjoy solving problems, building useful applications, and continuously improving my skills.
+## Selected projects
 
-My goal is to become a strong software engineer and contribute to impactful products that solve real problems.
+### [E-commerce API](https://github.com/Arnas-Codes/E-commerce-backend-from-scratch)
 
-<br clear="all">
- 
----
+Built an Express and MongoDB backend for products, carts, orders, and inventory. Checkout updates the order, stock, and cart in one transaction. An idempotency key lets clients retry without creating duplicate orders. I wrote integration tests and set up GitHub Actions.
 
+[Architecture](https://github.com/Arnas-Codes/E-commerce-backend-from-scratch/blob/main/docs/architecture.md) · [API reference](https://github.com/Arnas-Codes/E-commerce-backend-from-scratch/blob/main/docs/api.md) · [CI](https://github.com/Arnas-Codes/E-commerce-backend-from-scratch/actions)
 
-## My Portfolio And Projects
-*click to visit
-<p align="center">
-  <a href="https://arnas-codes.github.io/Arnas-Codes-Portfolio/#home">
-    <img src="https://github.com/user-attachments/assets/741fb55a-7463-451f-8715-262153b16dc2" width="500"/>
-  </a>
+### [REST Countries Explorer](https://github.com/Arnas-Codes/REST-Countries-API)
 
----
-## Tech Stack
+React app that fetches country data from a public API and supports name search, region filters, and country detail pages. [Live demo](https://arnas-codes.github.io/REST-Countries-API/)
 
-### Languages 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts" />
-</p>
+### [Gym Website](https://github.com/Arnas-Codes/Gym-Website)
 
-### Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite,redux" />
-</p>
+Responsive React landing page built with Tailwind CSS and Framer Motion. [Live demo](https://arnas-codes.github.io/Gym-Website/)
 
-### Tools
-<p align="center">
-   <img src="https://skillicons.dev/icons?i=git,github" />
-   </p>
+## Currently building
 
-
-## 🌐 Connect with Me
-
-* 💼 GitHub: [@arnasdev](https://github.com/arnasdev)
-* 🔗 LinkedIn: [Arnas Foysal](https://linkedin.com/in/arnas-foysal-6585bb414)
-* 📧 Email: [arnas.codes@gmail.com](mailto:arnas.codes@gmail.com)
-* 💬 Discord: arnas_001
-* 🌍 Portfolio: [arnas.codes.com](https://arnas-codes.github.io/Arnas-Codes-Portfolio/#home)
-* 💬 Facebook : [A.Codes](https://www.facebook.com/profile.php?id=61590884627446)
-* 💬 Open to collaboration and internships
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arnas-Codes&style=flat-square&color=blue"/>
-</p>
+An [inventory API](https://github.com/Arnas-Codes/inventory-management) with Express, PostgreSQL, and Prisma. The current version has product and category endpoints, a relational schema, and a database migration.
